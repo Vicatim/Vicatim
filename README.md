@@ -1,6 +1,6 @@
 # Hi, I'm Gökay Yanartaş
 
-Senior frontend engineer (React, TypeScript, 7+ years). I build software with a team of AI agents and accept the results myself.
+Senior Frontend & AI Engineer (React, TypeScript, 7+ years). I build software with a team of AI agents and accept the results myself.
 
 - **Frontend:** interfaces for large, deeply nested data; component libraries with a real test strategy (Jest, Cypress, Storybook).
 - **AI-native workflow:** Claude Code every day: project rules (CLAUDE.md), custom skills, hooks, MCP servers, fixed agent roles (builder, helper, reviewer) and a human acceptance step on a task board.
