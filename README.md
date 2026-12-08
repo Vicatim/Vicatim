@@ -1,4 +1,4 @@
-# Hi, I'm Gökay Yanartas
+# Hi, I'm Gökay Yanartaş
 
 Senior frontend engineer (React, TypeScript, 7+ years). I build software with a team of AI agents and accept the results myself.
 
